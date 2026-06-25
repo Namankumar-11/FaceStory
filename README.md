@@ -137,9 +137,14 @@ Final Personalized Caricature
 
 FaceStory AI demonstrates how Generative AI, Computer Vision, and Multimodal AI can be combined to create highly personalized storytelling experiences while solving one of the most important challenges in AI-generated content: identity consistency.
 
+
+# results
+<img width="826" height="425" alt="Screenshot 2026-06-24 221446" src="https://github.com/user-attachments/assets/70d8127a-9f45-4ef7-9177-92f5cc7958b4" />
+
+
 ---
 
-## Author
+
 
 Naman Kumar
 
